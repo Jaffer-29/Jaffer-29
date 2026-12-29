@@ -1,43 +1,23 @@
 # Hi, I'm Muhammad Jaffer 👋
 
-### Java Developer • Computer Science Student • Backend Enthusiast
+BS Computer Science student at **COMSATS University Islamabad, Abbottabad Campus**. I learn by building: desktop apps in Java, and data and AI projects in Python.
 
-I'm a BS Computer Science student at **COMSATS University Islamabad, Abbottabad Campus** with a passion for building clean, practical software. I enjoy solving problems, exploring backend technologies, and continuously improving my development skills through real-world projects.
+## Projects
 
-## 💻 Tech Stack
+| Project | What it is | Built with |
+|---|---|---|
+| [Clinical Data Pipeline](https://github.com/Jaffer-29/Clinical-Data-Pipeline) | Cleans and pseudonymises 1.89M rows of synthetic patient data, with an API that only returns counts of 10 or more | Python, DuckDB, FastAPI |
+| [Wumpus World](https://github.com/Jaffer-29/Wumpus-World) | Pixel-art cave game with an AI agent that explains its reasoning | Python, pygame-ce |
+| [DocuFlow](https://github.com/Jaffer-29/Docuflow-IDMS) | Desktop PDF reader with Huffman file compression written from scratch | Java 21, JavaFX |
+| [Hospital Management System](https://github.com/Jaffer-29/Hospital-Management-System) | Desktop app for patients, appointments and medicine stock | Java, Swing |
 
-**Languages**
+## Skills
 
-* Java
-* C
+- **Languages:** Java, Python, C
+- **Tools:** Git, Maven, JavaFX, Swing, FastAPI, DuckDB, pytest
+- **Fundamentals:** object-oriented programming, data structures and algorithms, computer networks
+- **Learning now:** Spring Boot
 
-**Core Concepts**
+## Contact
 
-* Object-Oriented Programming
-* Data Structures & Algorithms
-* Problem Solving
-
-**Tools & Technologies**
-
-* Git
-* GitHub
-* Java Swing
-* Spring Boot *(Currently Learning)*
-
-## 🌱 Currently Exploring
-
-* Backend Development with Spring Boot
-* Software Design Principles
-* Building Scalable Java Applications
-
-## 📌 Featured Work
-
-Explore my pinned repositories below to see the projects I've been building and learning from.
-
-## 📫 Connect
-
-* GitHub: **github.com/Jaffer-29**
-
----
-
-> *"Programming isn't about what you know; it's about what you can figure out."* — Chris Pine
+[LinkedIn](https://www.linkedin.com/in/muhammadjaffer)
